@@ -1,0 +1,30 @@
+div.tab{
+    width:250px;
+    height:100px;
+    padding: 10px;
+    overflow-y: auto;
+    margin:10px;
+}
+div.tab a{
+    background-color:rgb(146, 133, 133);
+    border:5px;
+    border-radius: 5px;
+    text-align:center;
+    display:block;
+    padding:5px;
+    margin:3px;
+    color:black;
+    text-decoration-line: none;
+    font-size: 20px;
+}
+div.container{
+    display:flex;  
+}
+div.ss{
+    flex:1;
+}
+iframe {
+    width: 100%;
+    height: 500px;
+    border:0px;
+}
